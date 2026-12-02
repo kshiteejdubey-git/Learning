@@ -1,0 +1,31 @@
+{{ 'reviews-widget.css' | asset_url | stylesheet_tag }}
+
+<div
+  id="tp-reviews-root"
+  class="tp-widget"
+  data-shop="{{ shop.permanent_domain }}"
+  data-product-id="{{ product.id }}"
+  data-product-title="{{ product.title | escape }}"
+  data-product-handle="{{ product.handle | escape }}"
+  data-api-endpoint="/apps/reviews"
+  style="--tp-accent: {{ block.settings.accent_color | default: '#2b7a8e' }};"
+></div>
+
+<script src="{{ 'reviews-widget.js' | asset_url }}" defer></script>
+
+{% schema %}
+{
+  "name": "Product Reviews & Media",
+  "target": "section",
+  "templates": ["product"],
+  "settings": [
+    {
+      "type": "color",
+      "id": "accent_color",
+      "label": "Star & Bar Accent Color",
+      "default": "#2b7a8e"
+    }
+  ]
+}
+{% endschema %}
+

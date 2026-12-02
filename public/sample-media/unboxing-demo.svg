@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <defs>
+    <linearGradient id="vbg1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1d2d35"/>
+      <stop offset="100%" stop-color="#2b4c59"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#vbg1)"/>
+  <rect x="145" y="100" width="110" height="185" rx="10" fill="#2b7a8e" opacity="0.85"/>
+  <rect x="170" y="68" width="60" height="32" rx="4" fill="#111827"/>
+  <text x="200" y="335" text-anchor="middle" fill="#e5e7eb" font-family="sans-serif" font-size="14" font-weight="600">UNBOXING CLIP • 0:18</text>
+</svg>
