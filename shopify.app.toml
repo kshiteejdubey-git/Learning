@@ -2,7 +2,7 @@
 
 client_id = "21720883fffd97c233437db55a0f7767"
 name = "Trustpilot"
-application_url = "https://example.com"
+application_url = "https://learning-production-9754f5f2.up.railway.app"
 embedded = true
 
 [access_scopes]
@@ -71,10 +71,10 @@ api_version = "2026-10"
   query_filter = "product.status:'ACTIVE'"
 
 [auth]
-redirect_urls = [ "https://example.com/api/auth" ]
+redirect_urls = [ "https://learning-production-9754f5f2.up.railway.app/api/auth" ]
 
 [app_proxy]
-url = "https://example.com/api/reviews"
+url = "https://learning-production-9754f5f2.up.railway.app/api/reviews"
 subpath = "reviews"
 prefix = "apps"
 
