@@ -2,7 +2,7 @@
 
 client_id = "21720883fffd97c233437db55a0f7767"
 name = "Trustpilot"
-application_url = "https://learning-production-9754f5f2.up.railway.app"
+application_url = "https://learning-153s.onrender.com"
 embedded = true
 
 [access_scopes]
@@ -71,13 +71,12 @@ api_version = "2026-10"
   query_filter = "product.status:'ACTIVE'"
 
 [auth]
-redirect_urls = [ "https://learning-production-9754f5f2.up.railway.app/api/auth" ]
+redirect_urls = [ "https://learning-153s.onrender.com/api/auth" ]
 
 [app_proxy]
-url = "https://learning-production-9754f5f2.up.railway.app/api/reviews"
+url = "https://learning-153s.onrender.com/api/reviews"
 subpath = "reviews"
 prefix = "apps"
 
 [build]
-include_config_on_deploy = true
 automatically_update_urls_on_dev = true
